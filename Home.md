@@ -1,3 +1,0 @@
-Liberation Circuit
-
-[[Weapons|weapons]]
